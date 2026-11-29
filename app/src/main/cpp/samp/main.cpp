@@ -255,7 +255,7 @@ void DoInitStuff()
 	{
 		//ReadSettingFile();
 
-		pNetGame = new CNetGame("192.168.0.86", 8080, pSettings->Get().szNickName, pSettings->Get().szPassword);
+		pNetGame = new CNetGame("185.169.134.67", 7777, pSettings->Get().szNickName, pSettings->Get().szPassword);
 		bNetworkInited = true;
 
         FLog("DoInitStuff end");
